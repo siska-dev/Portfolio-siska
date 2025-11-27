@@ -1,0 +1,281 @@
+body{
+    background-color: black;
+    color: white;
+}
+
+.oo img{
+    width: 50%;
+    border-radius: 50%;
+    height: 15%;
+}
+
+.line{
+    width: 85%;
+    height: 1px;
+    background-color: grey;
+    margin-left: 14px;
+    margin-top: 30px;
+}
+
+.line2{
+    width: 30px;
+    height: 3px;
+    background-color: grey;
+}
+
+.line1{
+    width: 160px;
+    height: 3px;
+    background-color: orangered; 
+    margin-left: 30px;   
+}
+
+.line4{
+    width: 50px;
+    height: 3px;
+    background-color: grey;
+}
+
+.line3{
+    width: 140px;
+    height: 3px;
+    background-color: orangered; 
+    margin-left: 30px;   
+}
+
+.line6{
+    width: 175px;
+    height: 3px;
+    background-color: grey;
+}
+
+.line5{
+    width: 15px;
+    height: 3px;
+    background-color: orangered; 
+    margin-left: 30px;   
+}
+
+.line8{
+    width: 60px;
+    height: 3px;
+    background-color: grey;
+}
+
+.line7{
+    width: 130px;
+    height: 3px;
+    background-color: orangered; 
+    margin-left: 30px;   
+}
+
+.rr{
+    display: inline-flex;
+}
+
+.d{
+    background-color: orangered;
+    color: white;
+    width: 20px;
+    padding: 10px;
+    font-size: 12px;
+    border-radius: 50%;
+    text-align: center;
+}
+
+.c{
+    display: flex;
+    gap: 70px;
+    margin-left: 45px;
+    margin-top: 20px;
+}
+
+.e{
+    font-size: 10px;
+}
+
+.f{
+    display: flex;
+    gap: 120px;
+    margin-left: 30px;
+    margin-top: 40px;
+}
+
+.z{
+    display: flex;
+    gap: 135px;
+    margin-left: 30px;
+}
+
+.x{
+    display: flex;
+    gap: 150px;
+    margin-left: 30px;
+}
+
+.y{
+    display: flex;
+    gap: 130px;
+    margin-left: 30px;
+}
+
+.u{
+    display: flex;
+    gap: 100px;
+}
+
+.v{
+    display: flex;
+    gap: 70px;
+}
+
+.r{
+    display: flex;
+    gap: 125px;
+}
+
+.oo{
+    text-align: center;
+    background-color: rgb(27, 26, 26);
+    margin: 5px;
+    padding: 3px;
+}
+
+.ac{
+    text-align: justify;
+    margin-left: 25px;
+}
+
+.ww a{
+    padding: 10px;
+    text-decoration: none;
+    font-size: 24px;
+    margin: 22px;
+}
+
+.ww{
+    background-color: rgb(27, 26, 26);
+    margin: 5px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.tt{
+    background-color: rgb(37, 33, 33);
+    width: 250px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.ab{
+    display: inline-flex;
+    gap: 40px;
+}
+
+.abc{
+    text-decoration: none;
+    color: black;
+    background-color: orangered;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 15px;
+}
+
+.ld img{
+    width: 170px;
+    height: 280px;
+    border-radius: 20px;
+}
+
+.ld{
+    display: flex;
+    gap: 50px;
+    background: url(image/pngtree-abstract-glowing-microchip-with-processor-computer-hardware-ai-generated-image_15684841.jpg);
+    padding-right: 20px;
+    padding-left: 20px;
+}
+
+.aldo h1{
+    font-size: 40px;
+}
+
+.aldo code{
+    font-size: 19px;
+}
+
+.ss{
+    background-color: rgb(37, 33, 33);
+    padding: 10px;
+    padding-right:80px;
+    padding-left: 20px;
+}
+
+.mm{
+    display: flex;
+    gap: 90px;
+}
+
+.mm strong{
+    font-size: 25px;
+    color: orangered;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.nn{
+    display: flex;
+    gap: 90px;
+}
+
+h4{
+    font-size: 25px;
+    text-align: center;
+    background-color: orangered;
+    padding: 10px;
+}
+
+.zz{
+    background-color: rgb(27, 26, 26);
+    padding: 10px;
+    border-radius: 18px;
+    border: 2px solid orangered;
+}
+
+.zz h1{
+    font-size: 23px;
+}
+
+.zz p{
+    font-size: 18px;
+}
+
+.xx{
+    background-color: rgb(27, 26, 26);
+    padding: 10px;
+    border-radius: 18px;
+    border: 2px solid orangered;
+    width: 280px;
+}
+
+.xx h2{
+    font-size: 23px;
+}
+
+.xx p{
+    font-size: 18px;
+}
+
+.yy{
+    background-color: rgb(27, 26, 26);
+    padding: 10px;
+    border-radius: 18px;
+    border: 2px solid orangered;
+    width: 290px;
+    margin-top: 20px;
+    
+}
+
+.yy h3{
+    font-size: 23px;
+}
+
+.yy p{
+    font-size: 18px;
+}
