@@ -279,3 +279,80 @@ h4{
 .yy p{
     font-size: 18px;
 }
+
+@media (max-width: 700px) {
+.ss{
+    padding: 10px;
+    width: 400px;
+}
+
+.zz{
+    padding: 6px;
+    width: 290px;
+}
+
+.zz h1{
+    font-size: 15px;
+}
+
+.zz p{
+    font-size: 14px;
+}
+
+.xx{
+    padding: 6px;
+}
+
+.xx h2{
+    font-size: 15px;
+}
+
+.xx p{
+    font-size: 14px;
+}
+
+.yy{
+    padding: 6px;
+    width: 180px;
+}
+
+.yy h3{
+    font-size: 15px;
+}
+
+.yy p{
+    font-size: 14px;
+}
+
+.nn{
+    display: flex;
+    gap: 20px;
+}
+
+.mm{
+    display: flex;
+    gap: 0px;
+}
+
+.mm strong{
+    font-size: 19px;
+}
+
+.mm p{
+    font-size: 14px;
+}
+
+.ld img{
+    width: 170px;
+    height: 200px;
+}
+
+.aldo h1{
+    font-size: 20px;
+}
+
+.aldo code{
+    font-size: 14px;
+}
+
+}
