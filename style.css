@@ -153,8 +153,14 @@ body{
     margin: 22px;
 }
 
+.ww img{
+    width: 30px;
+    border-radius: 50%;
+}
+
 .ww{
     background-color: rgb(27, 26, 26);
+    padding: 8px;
     margin: 5px;
     text-align: center;
     margin-top: 30px;
@@ -180,8 +186,8 @@ body{
 }
 
 .ld img{
-    width: 170px;
-    height: 280px;
+    width: 150px;
+    height: 250px;
     border-radius: 20px;
 }
 
@@ -353,6 +359,129 @@ h4{
 
 .aldo code{
     font-size: 14px;
+}
+
+.line{
+    width: 85%;
+    height: 1px;
+    background-color: grey;
+    margin-left: 14px;
+    margin-top: 30px;
+}
+
+.line2{
+    width: 10px;
+    height: 3px;
+    background-color: grey;
+}
+
+.line1{
+    width: 90px;
+    height: 3px;
+    background-color: orangered; 
+    margin-left: 26px;   
+}
+
+.line4{
+    width: 30px;
+    height: 3px;
+    background-color: grey;
+}
+
+.line3{
+    width: 70px;
+    height: 3px;
+    background-color: orangered; 
+    margin-left: 26px;   
+}
+
+.line6{
+    width: 95px;
+    height: 3px;
+    background-color: grey;
+}
+
+.line5{
+    width: 5px;
+    height: 3px;
+    background-color: orangered; 
+    margin-left: 26px;   
+}
+
+.line8{
+    width: 40px;
+    height: 3px;
+    background-color: grey;
+}
+
+.line7{
+    width: 60px;
+    height: 3px;
+    background-color: orangered; 
+    margin-left: 26px;   
+}
+
+.tt{
+    background-color: rgb(37, 33, 33);
+    width: 150px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.ww a{
+    text-decoration: none;
+    margin: 2px;
+}
+
+.u{
+    display: flex;
+    gap: 28px;
+}
+
+.v{
+    display: flex;
+    gap: 1px;
+}
+
+.r{
+    display: flex;
+    gap: 49px;
+}
+
+.ac{
+    text-align: justify;
+    margin-left: 12px;
+}
+
+.c{
+    display: flex;
+    gap: 20px;
+    margin-left: 22px;
+    margin-top: 20px;
+}
+
+.f{
+    display: flex;
+    gap: 27px;
+    margin-left: 30px;
+    margin-top: 40px;
+}
+
+.z{
+    display: flex;
+    gap: 42px;
+    margin-left: 30px;
+}
+
+.x{
+    display: flex;
+    gap: 57px;
+    margin-left: 30px;
+}
+
+.y{
+    display: flex;
+    gap: 37px;
+    margin-left: 30px;
 }
 
 }
